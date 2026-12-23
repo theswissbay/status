@@ -1,7 +1,7 @@
 url: https://gitlab.theswissbay.ch/users/sign_in
-status: down
-code: 502
-responseTime: 748
-lastUpdated: 2026-12-23T22:51:45.986Z
+status: up
+code: 200
+responseTime: 766
+lastUpdated: 2026-12-23T22:56:42.012Z
 startTime: 2022-10-17T19:38:49.000Z
 generator: Upptime <https://github.com/upptime/upptime>
