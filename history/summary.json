@@ -85,7 +85,7 @@
     "timeMonth": 747,
     "timeYear": 795,
     "dailyMinutesDown": {
-      "2026-12-28": 1053,
+      "2026-12-28": 1076,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -457,16 +457,16 @@
     "url": "https://gitlab.theswissbay.ch/users/sign_in",
     "icon": "https://gitlab.theswissbay.ch/assets/favicon-72a2cad5025aa931d6ea56c3201d1f18e68a8cd39788c7c80d5b2b82aa5143ef.png",
     "slug": "git-lab",
-    "status": "down",
+    "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "98.38%",
+    "uptimeWeek": "99.77%",
+    "uptimeMonth": "99.84%",
     "uptimeYear": "99.28%",
     "time": 957,
-    "timeDay": 15484,
-    "timeWeek": 3351,
-    "timeMonth": 1682,
+    "timeDay": 10535,
+    "timeWeek": 3142,
+    "timeMonth": 1658,
     "timeYear": 940,
     "dailyMinutesDown": {
       "2026-10-18": 400,
@@ -475,7 +475,7 @@
       "2026-10-21": 930,
       "2026-10-22": 675,
       "2026-11-29": 45,
-      "2026-12-28": 0
+      "2026-12-28": 23
     }
   },
   {
