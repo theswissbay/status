@@ -74,7 +74,7 @@
     "icon": "https://fourid.theswissbay.ch/static/img/ico.webp",
     "slug": "4id",
     "status": "down",
-    "uptime": "69.46%",
+    "uptime": "69.43%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -83,9 +83,9 @@
     "timeDay": 519,
     "timeWeek": 588,
     "timeMonth": 715,
-    "timeYear": 782,
+    "timeYear": 778,
     "dailyMinutesDown": {
-      "2026-12-30": 282,
+      "2026-12-30": 1435,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -465,7 +465,7 @@
     "uptimeYear": "99.28%",
     "time": 956,
     "timeDay": 873,
-    "timeWeek": 3125,
+    "timeWeek": 3555,
     "timeMonth": 1697,
     "timeYear": 939,
     "dailyMinutesDown": {
@@ -483,9 +483,9 @@
     "url": "85.195.200.187",
     "icon": "https://gitlab.theswissbay.ch/assets/favicon-72a2cad5025aa931d6ea56c3201d1f18e68a8cd39788c7c80d5b2b82aa5143ef.png",
     "slug": "git-lab-ssh",
-    "status": "up",
+    "status": "down",
     "uptime": "99.43%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
@@ -508,7 +508,8 @@
       "2026-10-01": 40,
       "2026-11-16": 19,
       "2026-11-18": 29,
-      "2026-11-23": 17
+      "2026-11-23": 17,
+      "2026-12-30": 0
     }
   }
 ]
